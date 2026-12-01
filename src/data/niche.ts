@@ -193,11 +193,14 @@ export const SERIES: Series[] = [
   { key: 'brands', heading: 'Is It a Good Brand? More Brand Reviews', re: /^best-(anker|jackery|bluetti|generac|honda|champion)-/ },
   { key: 'costs', heading: 'More Costs, Lifespans and Timing', re: /-cost$|^how-long-|^best-time-to-buy-/ },
   { key: 'outage', heading: 'More Outage Gear', re: /^best-(indoor-heater|emergency-lantern|hand-crank-radio|battery-powered-fan|fuel-transfer-pump|ups-battery|whole-house-surge|generator-transfer-switch|power-inverter)/ },
-  // The older home and yard guides, grouped by subject.
+  // The older home and yard guides, grouped by subject. Basement and stone come first: the driveway and deck
+  // patterns below would otherwise swallow "marble", "granite" and "interior-vs-exterior-basement-...".
+  { key: 'basement', heading: 'More Basement Waterproofing Guides', re: /basement|cinder-block|efflorescence|hydrostatic|sump|drylok|crawl-space|damp|french-drain|hydraulic-cement|encapsulation|vapor-barrier/, hub: { href: '/best-basement-wall-sealer/', text: 'Best basement wall sealers: the 7 ranked' } },
+  { key: 'mold', heading: 'More Mold and Humidity Guides', re: /mold|mildew|dehumidifier/ },
+  { key: 'stone', heading: 'More Stone, Tile and Countertop Sealer Guides', re: /marble|granite|quartz|travertine|slate|limestone|soapstone|grout|countertop|stone-seal|silane-vs-siloxane/ },
   { key: 'driveway', heading: 'More Driveway and Concrete Guides', re: /driveway|asphalt|concrete|paver|polymeric|latex-ite|black-jack|sika-fastfix|brick|stone-seal|granite|marble|stamped/ },
   { key: 'deck', heading: 'More Deck, Fence and Exterior Guides', re: /deck|fence|redwood|teak|cedar|chimney|wood-sealer|caulk|exterior/ },
   { key: 'garage', heading: 'More Garage Floor Guides', re: /garage-floor|epoxy|acid-etching/ },
-  { key: 'basement', heading: 'More Basement and Mold Guides', re: /basement|cinder-block|mold|dehumidifier|sump/ },
   { key: 'yard', heading: 'More Lawn and Yard Guides', re: /lawn|mower|trimmer|leaf|chainsaw|tractor|hookaroon|weed|log-splitter|snow/ },
 ];
 

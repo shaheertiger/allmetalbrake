@@ -9,6 +9,21 @@ stats 29 May to 20 Nov, daily totals to 25 Nov) and Vercel Analytics (project `a
 DuckDuckGo, Bing, Yahoo, Ecosia, Brave, 28 Oct to 27 Nov). Google is ignored on purpose. Ported to `main` the
 same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are unchanged.
 
+
+## 1 Dec 2026 update (Bing API + Vercel, owner's "one core niche" rules: `docs/core-niche.md`)
+
+- Bing, 1-28 Nov: 268 on-topic queries, 9 pages with clicks. Every one is a sealer page: driveway dry time (213 impr,
+  5 clicks), moss on asphalt, marble, asphalt sealer, basement wall sealer, polymeric sand, Latex-ite, Tekton, Rockwell.
+- Vercel search visitors, 30 days: duckduckgo 30, bing 11, yahoo 7, brave 5. Every search landing page is a sealer
+  page (driveway dry time 10, marble 7, polymeric sand 4, basement wall 3, Latex-ite 3, cinder block 2).
+- **Backup power earned zero Bing clicks and zero search visits.** thehonestreviewers.com owns those queries with the
+  same slugs. The daily run no longer writes backup-power pages; it works one sealer niche at a time.
+- Active niche from today: **Basement Waterproofing and Wall Sealers** (year-round; driveway sealer waits for its
+  season, from 1 March). Head-term volume on Bing decides the order (`docs/core-niche.md`).
+- Snippets: marble, driveway dry time and Ryobi already lead with the query; their problem is position 5-8, not
+  the title, so they were left alone. The basement pillar's title did not contain "basement wall sealer" and was
+  fixed.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),

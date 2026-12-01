@@ -24,6 +24,12 @@ What differs between the two sites lives only in:
 Content format: [`docs/content-schema.md`](docs/content-schema.md). Products carry a 1-4 price `tier`
 instead of a dollar band.
 
+**allmetalbrake-only additions (1 Dec 2026):** `scripts/bing-keywords.mjs`, `scripts/niche-links.mjs`,
+`scripts/indexnow-changed.mjs`, `scripts/fetch-article-images.mjs`, `scripts/structure-check.mjs` (ported from
+thehonestreviewers.com). The new `img` section block (`src/lib/data.ts` `ImgBlock`, `src/components/SectionBody.astro`,
+`.pick-photo` in `src/styles/global.css`) is backward compatible; copy those three files to enthusiastreview.com to
+keep the template byte-identical.
+
 ## Commands
 
 | Command | Action |

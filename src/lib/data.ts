@@ -56,7 +56,9 @@ export interface Pick {
 
 export interface Table { caption?: string; head: string[]; rows: string[][] }
 /** One block of a section written in order: sub-heading, paragraph, list or table. */
-export type Block = { h3: string } | { p: string } | { ul: string[] } | { ol: string[] } | { table: Table };
+/** `img`: a product photo from the Amazon Creators API (scripts/fetch-article-images.mjs), linked to its listing. */
+export type ImgBlock = { img: { src: string; alt: string; href: string; asin?: string } };
+export type Block = { h3: string } | { p: string } | { ul: string[] } | { ol: string[] } | { table: Table } | ImgBlock;
 
 export interface Section {
   h: string;
