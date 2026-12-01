@@ -112,6 +112,16 @@ node scripts/structure-check.mjs <today's slugs>   # THR targets: 25+ unique int
 
 Fix every error. Spot-check one built page in `dist/`.
 
+**Whole site, every Monday** (owner, 1 Dec 2026: "make sure our whole website follows" the THR structure):
+
+```bash
+node scripts/structure-check.mjs $(ls src/data/guides | sed 's/\.json$//') | grep MISS
+npm run audit:seo -- --list
+```
+
+Fix up to 10 misses outside the niche the same day (contextual links in from related pages, H3s, answer-first
+descriptions). They count as refreshed pages for IndexNow. On 1 Dec 2026 the site stood at 265 of 283 passing.
+
 ## 7. Log, commit, merge
 
 - Add a dated row to `docs/daily-log.md`: Bing impressions/clicks (30 days), works / doesn't, every page touched
