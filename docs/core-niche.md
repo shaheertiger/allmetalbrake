@@ -86,3 +86,5 @@ node scripts/indexnow-changed.mjs <commit before today's work>    # or --slugs a
 ```
 
 Pages that got a new contextual link count as refreshed and are included (the git diff covers them).
+Removed URLs are included too (since Dec 3, 2026): guides deleted since that commit and new redirect sources in
+`vercel.json`, once production answers 301/308/404/410 for them. One-off lists: `--urls-file <file>`.
