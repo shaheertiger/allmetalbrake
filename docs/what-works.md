@@ -24,6 +24,12 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
   the title, so they were left alone. The basement pillar's title did not contain "basement wall sealer" and was
   fixed.
 
+## 7 Dec 2026 update
+
+- Bing, 22 Nov-5 Dec: 432 impressions, 12 clicks. `best-basement-wall-sealer` is still the only niche page with clicks (31 impr, 3 clicks, pos 4.5); it was deepened, not retitled (14-day rule).
+- Niche pages from 1 Dec have no Bing data yet: judge them after 14 days (A5). The cluster order continues from the highest-volume Bing head terms without a page.
+- Open head terms seen today (Bing US, 12 wk): radon 6,383 (radon mitigation system 3,469) is basement-adjacent but outside the waterproofing niche: owner's call before writing it; dehumidifier brands (Aprilaire 2,108, Midea 1,186, Santa Fe 1,154, Hisense 1,021) and liquid rubber 713 are next in-niche.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
