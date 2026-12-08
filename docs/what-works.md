@@ -33,7 +33,7 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 ## 8 Dec 2026 update
 
 - Bing data still ends 5 Dec (432 impr / 12 clicks in 14 days); no verdict changed. Niche pages from 1 and 7 Dec are judged after 14 days (A5).
-- Dehumidifier brand terms (Aprilaire 2,108, Midea 1,186, Santa Fe 1,154, Hisense 1,021, Frigidaire 601) and window well covers (1,458 + 1,027 + 581) now have pages. Still open in-niche: none above 1,000 except "flex seal" sub-terms (tape 1,322, products 1,293, spray 970), owned by flex-seal-review; retitle it toward "flex seal" after 9 Dec if it stays at position 8+.
+- Dehumidifier brand terms (Aprilaire 2,108, Midea 1,186, Santa Fe 1,154, Hisense 1,021, Frigidaire 601) and window well covers (1,458 + 1,027 + 581) now have pages. Biggest open in-niche terms seen today: "flex seal" sub-terms (tape 1,322, products 1,293, spray 970), owned by flex-seal-review; retitle it toward "flex seal" after 9 Dec if it stays at position 8+.
 
 ## Site positioning vs. what the data shows
 
