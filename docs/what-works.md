@@ -41,7 +41,7 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - **Winner: `best-basement-wall-sealer`**, 95 impressions / 6 clicks in 30 days (4.1 average position) plus 7 search visitors on Vercel in 14 days. "best basement wall waterproofing sealer" and "best interior basement wall sealer" sit near position 2. Best roundups matched to a buyer phrase are the format to repeat.
 - **Pages of 1, 7 and 8 Dec: no Bing impressions yet.** The 1 and 7 Dec pages are past 14 days. Bing's URL data shows many were only discovered between 9 and 20 Dec, and a few have no crawl on record. Pages in Bing's index went from 691 (14 Dec) to 758 (21 Dec). So this looks like indexing lag, not a verdict on the pages: judge them at 30 days (from 31 Dec), and publish 3-5 pages a day, not 7.
 - No more dehumidifier brand reviews until the five from 8 Dec show data (A5). Open terms: GE 719, Waykar 610, AlorAir 592, Aeocky 642, commercial dehumidifier 675, dehumidifier with pump 393.
-- `/rust-converter-vs-rust-remover/` still gets 38 impressions at position 4.6 but redirects to the home page. It is outside the active niche; rebuilding it is the owner's call.
+- `/rust-converter-vs-rust-remover/` was rebuilt on 22 Dec at the owner's request (it had redirected to the home page while still getting 38 impressions at position 4.6). It is a one-off outside the active niche. If it earns clicks after 14 days, "best rust remover" (248), "evaporust" (959) and "ospho" (485) are the next terms beside it.
 - Check Amazon links on old roundups: many picks still point to an Amazon search, not a product page. Fix them as pages are touched (`fetch-article-images.mjs`, then swap the link).
 
 ## Site positioning vs. what the data shows
