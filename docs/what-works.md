@@ -44,6 +44,13 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - `/rust-converter-vs-rust-remover/` was rebuilt on 22 Dec at the owner's request (it had redirected to the home page while still getting 38 impressions at position 4.6). It is a one-off outside the active niche. If it earns clicks after 14 days, "best rust remover" (248), "evaporust" (959) and "ospho" (485) are the next terms beside it.
 - Check Amazon links on old roundups: many picks still point to an Amazon search, not a product page. Fix them as pages are touched (`fetch-article-images.mjs`, then swap the link).
 
+## 23 Dec 2026 update
+
+- Bing still ends 20 Dec, so no verdict changed. Vercel search visitors: 35 in 9-22 Dec against 27 the 14 days before; best-basement-wall-sealer 7 against 2.
+- efflorescence-on-basement-walls had its first search visitor. One visit is not a trend; it was deepened, not retitled.
+- Check the offer condition before picking a product. The Amazon API can show IN_STOCK for a listing that only has used offers (Midea Cube with pump, Honeywell pump dehumidifier on 23 Dec). Require an offer with condition "New".
+- Open terms with volume: "sewage ejector pump" 476, "pipe insulation" 1,636, "crawl space door" 344, "sump pump basin" 386, "small dehumidifier" 373, "KILZ primer" 1,740 (mold primers were mostly out of stock on Amazon; recheck).
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),

@@ -195,8 +195,8 @@ export const SERIES: Series[] = [
   { key: 'outage', heading: 'More Outage Gear', re: /^best-(indoor-heater|emergency-lantern|hand-crank-radio|battery-powered-fan|fuel-transfer-pump|ups-battery|whole-house-surge|generator-transfer-switch|power-inverter)/ },
   // The older home and yard guides, grouped by subject. Basement and stone come first: the driveway and deck
   // patterns below would otherwise swallow "marble", "granite" and "interior-vs-exterior-basement-...".
-  { key: 'basement', heading: 'More Basement Waterproofing Guides', re: /basement|cinder-block|efflorescence|hydrostatic|sump|drylok|crawl-space|damp|french-drain|hydraulic-cement|encapsulation|vapor-barrier/, hub: { href: '/best-basement-wall-sealer/', text: 'Best basement wall sealers: the 7 ranked' } },
-  { key: 'mold', heading: 'More Mold and Humidity Guides', re: /mold|mildew|dehumidifier|moisture-absorber/ },
+  { key: 'basement', heading: 'More Basement Waterproofing Guides', re: /basement|cinder-block|efflorescence|hydrostatic|sump|drylok|crawl-space|damp|french-drain|hydraulic-cement|encapsulation|vapor-barrier|leak-detector|submersible-water-pump|heat-tape/, hub: { href: '/best-basement-wall-sealer/', text: 'Best basement wall sealers: the 7 ranked' } },
+  { key: 'mold', heading: 'More Mold and Humidity Guides', re: /mold|mildew|dehumidifier|moisture-absorber|hygrometer/ },
   { key: 'stone', heading: 'More Stone, Tile and Countertop Sealer Guides', re: /marble|granite|quartz|travertine|slate|limestone|soapstone|grout|countertop|stone-seal|silane-vs-siloxane/ },
   { key: 'driveway', heading: 'More Driveway and Concrete Guides', re: /driveway|asphalt|concrete|paver|polymeric|latex-ite|black-jack|sika-fastfix|brick|stone-seal|granite|marble|stamped/ },
   { key: 'deck', heading: 'More Deck, Fence and Exterior Guides', re: /deck|fence|redwood|teak|cedar|chimney|wood-sealer|caulk|exterior/ },
