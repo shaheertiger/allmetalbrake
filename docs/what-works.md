@@ -51,6 +51,15 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - Check the offer condition before picking a product. The Amazon API can show IN_STOCK for a listing that only has used offers (Midea Cube with pump, Honeywell pump dehumidifier on 23 Dec). Require an offer with condition "New".
 - Open terms with volume: "sewage ejector pump" 476, "pipe insulation" 1,636, "crawl space door" 344, "sump pump basin" 386, "small dehumidifier" 373, "KILZ primer" 1,740 (mold primers were mostly out of stock on Amazon; recheck).
 
+## 24 Dec 2026 update
+
+- Bing still ends 20 Dec, so no verdict changed. Vercel search visitors: 38 in 10-23 Dec against 27 the 14 days before; best-basement-wall-sealer 8 against 2.
+- **Check stock on winners, not only on new pages.** The #1 pick on best-basement-wall-sealer linked to an out-of-stock listing. In the niche, 10 of 97 linked products were out of stock. Re-check every linked ASIN each Monday (Creators API `getItems`, 10 ASINs a call).
+- Still out of stock, no matching listing found: DRYLOK Original 1 gal, Basepump RB750-EZ, Dri-Eaz Revolution, Frigidaire 50-pint with pump (older model on best-50-pint-dehumidifier).
+- best-50-pint-dehumidifier still shows old star ratings and rating counts. Remove them when that page is next edited.
+- `fetch-article-images.mjs` can match a sister listing (another color or size). After it runs, make sure each image's ASIN equals the ASIN in that pick's price link.
+- Open terms with volume: "sewage ejector pump" 476 (good stock on Amazon), "backwater valve" 508, "crawl space vents" 456, "small dehumidifier" 373, "air mover" 282 + 188, "waterproofing membrane" 371, "sump pump basin" 386, "crawl space door" 344.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
