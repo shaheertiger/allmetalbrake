@@ -60,6 +60,14 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - `fetch-article-images.mjs` can match a sister listing (another color or size). After it runs, make sure each image's ASIN equals the ASIN in that pick's price link.
 - Open terms with volume: "sewage ejector pump" 476 (good stock on Amazon), "backwater valve" 508, "crawl space vents" 456, "small dehumidifier" 373, "air mover" 282 + 188, "waterproofing membrane" 371, "sump pump basin" 386, "crawl space door" 344.
 
+## 25 Dec 2026 update
+
+- Bing data now runs to 23 Dec: 503 impressions / 12 clicks in 10-23 Dec, against 390 / 13 for 26 Nov-9 Dec. Impressions are up, clicks are flat. Page-level stats end 18 Dec, so page verdicts did not change.
+- `best-basement-wall-sealer` is still the only niche page with clicks (95 impressions / 6 clicks, position 4.1; 7 search visitors in 11-23 Dec against 2 before). Bing's index grew to 792 pages (758 on 21 Dec), so the indexing-lag reading of the 1, 7 and 8 Dec pages still holds. Judge them from 31 Dec.
+- `flex-seal-review` sat at position 8-9 for "flex seal reviews" with no clicks. Retitled on 25 Dec; do not change the title again before 8 Jan.
+- "liberty pumps" (4,650) is partly people looking for the company's own site, so expect a low click rate on that term.
+- Open terms with volume: "sump pump basin" 386, "small dehumidifier" 373, "waterproofing membrane" 371, "crawl space door" 344, "rmr-86" 340 (rmr-141-review exists), "mold armor" 674, "float switch" 878, "stego vapor barrier" 696 and "15 mil vapor barrier" 237.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
