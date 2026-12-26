@@ -68,6 +68,15 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - "liberty pumps" (4,650) is partly people looking for the company's own site, so expect a low click rate on that term.
 - Open terms with volume: "sump pump basin" 386, "small dehumidifier" 373, "waterproofing membrane" 371, "crawl space door" 344, "rmr-86" 340 (rmr-141-review exists), "mold armor" 674, "float switch" 878, "stego vapor barrier" 696 and "15 mil vapor barrier" 237.
 
+## 26 Dec 2026 update
+
+- Bing data to 24 Dec: 500 impressions / 13 clicks in 11-24 Dec, against 399 / 13 for 27 Nov-10 Dec. Impressions are up, clicks are flat. No page verdict changed; `best-basement-wall-sealer` is still the only niche page with clicks.
+- The 1, 7 and 8 Dec pages: Bing gave crawl data for 10 of 24. Six were crawled between 13 and 21 Dec; `best-basement-crack-sealer`, `best-window-well-covers`, `crawl-space-encapsulation` and `drylok-review` show no crawl at all. Check crawl status (Bing `GetUrlInfo`, slowly, it throttles) before calling any of them NOT WORKING on 31 Dec.
+- **Roundups whose picks only link to an Amazon search** are the next fixes: best-air-purifier-for-mold (6 of 6), best-basement-waterproofing-systems (6 of 6), best-paint-for-cinder-block (4), best-basement-floor-paint (3), best-hydraulic-cement (3), best-basement-crack-sealer (2), best-battery-backup-sump-pump (2), best-mold-remover (1), best-crawl-space-dehumidifier (1).
+- Dehumidifier reviews for Frigidaire, Santa Fe, Aprilaire, Hisense and Midea still print product prices. Remove them when those pages are next edited.
+- `bing-keywords.mjs` throttles after about 30 seeds in a row. Send 8-10 at a time.
+- Open terms with volume: "sump pump basin" 346 and "sump pit" 424 (only unbranded listings on Amazon), "redgard waterproofing" 635, "waterproofing membrane" 332, "mold armor" 600, "rmr-86" 294, "whole house dehumidifier" 374.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
