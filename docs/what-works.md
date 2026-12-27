@@ -77,6 +77,16 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - `bing-keywords.mjs` throttles after about 30 seeds in a row. Send 8-10 at a time.
 - Open terms with volume: "sump pump basin" 346 and "sump pit" 424 (only unbranded listings on Amazon), "redgard waterproofing" 635, "waterproofing membrane" 332, "mold armor" 600, "rmr-86" 294, "whole house dehumidifier" 374.
 
+## 27 Dec 2026 update
+
+- Bing data to 25 Dec: 494 impressions / 13 clicks in 12-25 Dec, against 422 / 13 for 28 Nov-11 Dec. Impressions are up, clicks are flat. No page verdict changed; `best-basement-wall-sealer` is still the only niche page with clicks.
+- `best-basement-crack-sealer`, `best-window-well-covers`, `crawl-space-encapsulation` and `drylok-review` still show no crawl in Bing `GetUrlInfo`. All four got a new link today, so they go to IndexNow again.
+- Outside drainage is the biggest open demand found in the niche so far ("catch basin" 2,204, "trench drain" 1,944). If the two pages earn impressions, "drain tile" (707) is next beside them.
+- Roundups that still have picks on an Amazon search: best-paint-for-cinder-block (4), best-basement-floor-paint (3), best-hydraulic-cement (3), best-basement-crack-sealer (2), best-battery-backup-sump-pump (2), best-mold-remover (1), best-crawl-space-dehumidifier (1).
+- `santa-fe-dehumidifier-review` and `aprilaire-dehumidifier-review` still print product prices, the Santa Fe one in its title. Remove them next (title change allowed; last changed 8 Dec).
+- `fetch-article-images.mjs` picked a sister listing on 5 of 28 products. Set images from the ASIN in the pick's own price link instead.
+- Open terms with volume: "kilz primer" 1,575 (broad brand term), "drain tile" 707, "basement windows" 637, "humidistat" 632 (few good listings), "radon fan" 420 (owner's call), "water transfer pump" 393, "sump pump basin" 346, "rmr-86" 294.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
