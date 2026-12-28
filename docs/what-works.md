@@ -87,6 +87,19 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - `fetch-article-images.mjs` picked a sister listing on 5 of 28 products. Set images from the ASIN in the pick's own price link instead.
 - Open terms with volume: "kilz primer" 1,575 (broad brand term), "drain tile" 707, "basement windows" 637, "humidistat" 632 (few good listings), "radon fan" 420 (owner's call), "water transfer pump" 393, "sump pump basin" 346, "rmr-86" 294.
 
+## 28 Dec 2026 update
+
+- Bing data to 26 Dec: 498 impressions / 15 clicks in 13-26 Dec, against 429 / 12 for 29 Nov-12 Dec. Page-level stats now run past 18 Dec. Small numbers: up a little, not a trend yet.
+- **Winner: `best-basement-wall-sealer`** (102 impressions / 6 clicks, position 4.0; 9 search visitors in 14-27 Dec against 3 before).
+- First Bing data on pages written since 1 Dec: `efflorescence-on-basement-walls` 1 click on 1 impression, `mold-vs-mildew` 2 impressions (position 6), `how-to-fix-a-damp-basement` 1 (position 4). One or two impressions are not a verdict. 30-day judging of the 1 Dec pages starts 31 Dec.
+- Bing's index: 810 pages (792 on 25 Dec). `GetUrlInfo` still has no crawl for `best-basement-crack-sealer`, `best-window-well-covers`, `drylok-review` and `best-moisture-absorber`; `crawl-space-encapsulation` was crawled on 28 Dec.
+- FIXABLE but outside the active niche: `best-granite-sealer` (23 impressions, 0 clicks, position 5.7). It belongs to the stone niche, next in the queue.
+- **Monday stock check** (253 linked ASINs, niche pages plus redwood, marble and rust converter): 6 out of stock, 5 replaced. Only DRYLOK Original (1 gal) is left; the page already offers KILZ beside it. HydraBarrier Supreme was refused: Amazon says 20 in high, the maker says 12.
+- Roundups that still have picks on an Amazon search: best-basement-floor-paint (3), best-hydraulic-cement (3), best-basement-crack-sealer (2), best-mold-remover (1); outside the niche best-redwood-sealer (7) and best-marble-sealer (6). Redwood is a winner, so fix it before 1 April.
+- Still printing dollar figures: midea, hisense, frigidaire and liquid-rubber reviews. Check whether they are product prices or running costs when editing.
+- Amazon lists AVAILABLE_DATE offers (not yet shipping) next to in-stock ones. Accept only IN_STOCK, IN_STOCK_SCARCE or, for made-to-order goods, LEADTIME.
+- Open terms with volume: "yolink" 1,468 (brand; its leak and shutoff kits fit the niche), "flex tape" 1,516 (flex-seal-review owns it; watch after 8 Jan), "drain tile" 749, "concrete patch" 606, "drainage pipe" 585, "perforated pipe" 525, "drylok paint" 557, "sump pit" 444, "french drain pipe" 335 (perforated pipe stock on Amazon is thin). "ozone generator" 1,523: EPA advises against them for mold, so no buying page.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
