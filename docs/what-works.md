@@ -100,6 +100,16 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - Amazon lists AVAILABLE_DATE offers (not yet shipping) next to in-stock ones. Accept only IN_STOCK, IN_STOCK_SCARCE or, for made-to-order goods, LEADTIME.
 - Open terms with volume: "yolink" 1,468 (brand; its leak and shutoff kits fit the niche), "flex tape" 1,516 (flex-seal-review owns it; watch after 8 Jan), "drain tile" 749, "concrete patch" 606, "drainage pipe" 585, "perforated pipe" 525, "drylok paint" 557, "sump pit" 444, "french drain pipe" 335 (perforated pipe stock on Amazon is thin). "ozone generator" 1,523: EPA advises against them for mold, so no buying page.
 
+## 29 Dec 2026 update
+
+- Bing data to 27 Dec: 502 impressions / 15 clicks in 14-27 Dec, against 433 / 13 for 30 Nov-13 Dec. Up a little, small numbers. No page verdict changed.
+- **Winner: `best-basement-wall-sealer`** (102 impressions / 6 clicks, position 4.0; 8 search visitors in 15-28 Dec against 4 before).
+- Bing's index: 812 pages (810 on 28 Dec). `GetUrlInfo` still has no crawl for `best-basement-crack-sealer`, `best-window-well-covers`, `drylok-review` and `best-moisture-absorber`. Judging of the 1 Dec pages starts 31 Dec; check crawl status first.
+- No roundup in the basement niche has a pick on an Amazon search any more. Outside it, about 90 roundups still do. Fix `best-redwood-sealer` (7, a winner) before 1 April and `best-marble-sealer` and `best-granite-sealer` (6 each) when the stone niche starts.
+- `concrobium-mold-control-review` still links its 32 oz two-pack (B0HHSRRDVN), which is AVAILABLE_DATE, not in stock. Recheck on Monday.
+- "yolink" and "flume water monitor" are partly people looking for the brand's own site or app, so expect a low click rate.
+- Open terms with volume: "drain tile" 749, "basement windows" 664, "pool cover pump" 647, "drylok paint" 557 (drylok-review should own it), "floor drain" 488, "sump pit" 444, "water transfer pump" 412, "sump pump basin" 388, "phyn" 326. "sump pump check valve" is only 92 ("check valve" 3,467 is mostly industrial).
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
