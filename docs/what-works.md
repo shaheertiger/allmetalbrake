@@ -110,6 +110,17 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - "yolink" and "flume water monitor" are partly people looking for the brand's own site or app, so expect a low click rate.
 - Open terms with volume: "drain tile" 749, "basement windows" 664, "pool cover pump" 647, "drylok paint" 557 (drylok-review should own it), "floor drain" 488, "sump pit" 444, "water transfer pump" 412, "sump pump basin" 388, "phyn" 326. "sump pump check valve" is only 92 ("check valve" 3,467 is mostly industrial).
 
+## 30 Dec 2026 update
+
+- Bing data to 28 Dec: 491 impressions / 13 clicks in 15-28 Dec, against 466 / 14 for 1-14 Dec. Flat. No page verdict changed.
+- **Winner: `best-basement-wall-sealer`** (102 impressions / 6 clicks, position 4.0; 9 search visitors in 16-29 Dec against 5 before).
+- `GetUrlInfo` still has no crawl for `best-basement-crack-sealer`, `best-window-well-covers`, `drylok-review` and `best-moisture-absorber`. All four are live, indexable and linked, so the block is Bing's crawl, not the page. Judging of the 1 Dec pages starts tomorrow: treat an uncrawled page as unjudged, not as NOT WORKING.
+- The sibling-link block (`src/data/niche.ts` `SERIES`) skipped the outside-drainage and flood pages from 25-28 Dec. They are in it now.
+- The Frigidaire, Hisense, Midea and Liquid Rubber reviews no longer print product prices.
+- `best-battery-powered-water-pump` still names the DEWALT DCE040; Amazon now sells the DCE050B. Check the older model's listing when that page is next edited.
+- "sandbags" (1,822) is partly people looking for free local bags, so expect a low click rate. "transfer pump" (1,231) is partly fuel; "milwaukee transfer pump" (980) belongs to `best-battery-powered-water-pump`.
+- Open terms with volume: "ge dehumidifier" 703, "aeocky dehumidifier" 590, "waykar dehumidifier" 576, "alorair dehumidifier" 553 (brand reviews on hold until the 8 Dec ones show data), "pool cover pump" 647, "drainage pipe" 585, "rigid foam insulation" 456, "sump pit" 444, "sump pump basin" 388, "phyn" 326, "radiant barrier" 325.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
