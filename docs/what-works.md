@@ -121,6 +121,18 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - "sandbags" (1,822) is partly people looking for free local bags, so expect a low click rate. "transfer pump" (1,231) is partly fuel; "milwaukee transfer pump" (980) belongs to `best-battery-powered-water-pump`.
 - Open terms with volume: "ge dehumidifier" 703, "aeocky dehumidifier" 590, "waykar dehumidifier" 576, "alorair dehumidifier" 553 (brand reviews on hold until the 8 Dec ones show data), "pool cover pump" 647, "drainage pipe" 585, "rigid foam insulation" 456, "sump pit" 444, "sump pump basin" 388, "phyn" 326, "radiant barrier" 325.
 
+## 31 Dec 2026 update (30-day check of the 1 Dec pages)
+
+- Bing data to 29 Dec: 484 impressions / 12 clicks in 16-29 Dec, against 481 / 14 for 2-15 Dec. Flat.
+- **Winner: `best-basement-wall-sealer`** (102 impressions / 6 clicks, position 4.0; 8 search visitors in 17-30 Dec against 6 before).
+- **The 10 pages of 1 Dec at 30 days:** only `mold-vs-mildew` has impressions (2). `GetUrlInfo` shows eight were first crawled between 13 and 30 Dec, so most have had 1 to 18 days in the index. `drylok-review` and `best-basement-crack-sealer` still have no crawl. Verdict: NOT WORKING YET, mostly late crawling. Improved once today: `drylok-review` (also retargeted to "drylok paint"), `best-crawl-space-dehumidifier`, `how-to-waterproof-a-basement-floor`. Do not retitle the first two before 14 Jan. Next check: 14 Jan.
+- `egress-window-requirements` (7 Dec) had its first search visitor. One visit is not a trend.
+- New page type today: inspection and cleanup tools (air scrubber, HEPA vacuum, thermal camera, borescope, sewer camera). Judge from 14 Jan before adding more tools (A5). "flir" and "teslong" searches are partly people looking for the brand's own site.
+- DRYLOK is now sold by Sika (drylok.com redirects to it). Its coverage is 75 sq ft a gallon for coat one, 75-100 for coat two: 23-27 gallons for two coats on 1,000 sq ft. `best-basement-wall-sealer` said 18-24; corrected.
+- AlorAir's HDi65S is a 55-pint unit (AHAM) with a pump, not 65 pints. Check that the 19.6 ft on `best-dehumidifier-with-pump` and `best-commercial-dehumidifier` is pump lift and not only hose length.
+- Rigid foam: "foam board insulation" 1,295, "insulation board" 1,358 and "polyiso insulation" 890 have demand, but Amazon mostly lists small craft sheets. No page.
+- Open terms with volume: "pool cover pump" 647, "drainage pipe" 585, "sump pit" 444, "weep holes" 477, "moisture barrier" 373, "damp proofing" 293, "dricore" 250, "drainage mat" 236, plus the held dehumidifier brands (GE 703, Waykar 576, AlorAir 553).
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
