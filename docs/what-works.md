@@ -133,6 +133,17 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - Rigid foam: "foam board insulation" 1,295, "insulation board" 1,358 and "polyiso insulation" 890 have demand, but Amazon mostly lists small craft sheets. No page.
 - Open terms with volume: "pool cover pump" 647, "drainage pipe" 585, "sump pit" 444, "weep holes" 477, "moisture barrier" 373, "damp proofing" 293, "dricore" 250, "drainage mat" 236, plus the held dehumidifier brands (GE 703, Waykar 576, AlorAir 553).
 
+## 1 Jan 2027 update
+
+- Bing data to 30 Dec: 495 impressions / 12 clicks in 17-30 Dec, against 491 / 16 for 3-16 Dec. 30 days: 1,038 / 30 against 1,210 / 17 in November. Flat over two weeks, and more clicks from fewer impressions over the month. No page verdict changed.
+- **Winner: `best-basement-wall-sealer`** (102 impressions / 6 clicks, position 4.0; 8 search visitors in 18-31 Dec against 6 before). Deepened: wall-floor joint and Consumer Reports H3s. Title kept.
+- `GetUrlInfo`: `drylok-review` was crawled for the first time today, one day after its rewrite. `best-basement-crack-sealer`, `best-window-well-covers` and `best-moisture-absorber` still have no crawl. Uncrawled means unjudged.
+- **Brand terms are bigger than product-type terms.** "sikaflex" 2,947 and "kilz" 1,726 against "polyurethane sealant" 694 and "stain blocking primer" 27. Brand "which one do I need" reviews are also the format that earns clicks here. Judge both pages from 15 Jan before adding more sealant or primer brands (A5).
+- `best-battery-powered-water-pump` had 3 of 6 picks out of stock, used only or an old model. Replaced. Its SEAFLO figures were for a different pump and were corrected. The Monday stock check should include the pump and water pages outside the basement category.
+- The 19.6 ft on the AlorAir HDi65S is pump lift: the Amazon listing says "lifting distance". Checked, no change needed.
+- Window well cover price bands were removed (owner's rule). Remaining dollar figures on niche roundups are running costs or contractor costs.
+- Open terms with volume: "radon detector" 836 (owner's call, like the other radon terms), "floor squeegee" 445 (good Amazon stock), "air quality monitor" 440, "odor eliminator" 914, "drainage pipe" 585, "moisture barrier" 373, "pipe repair clamp" 201, "dricore" 250.
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
