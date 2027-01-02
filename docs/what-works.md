@@ -144,6 +144,17 @@ same day from the old `.astro` codebase's `docs/WHAT-WORKS.md`; the numbers are 
 - Window well cover price bands were removed (owner's rule). Remaining dollar figures on niche roundups are running costs or contractor costs.
 - Open terms with volume: "radon detector" 836 (owner's call, like the other radon terms), "floor squeegee" 445 (good Amazon stock), "air quality monitor" 440, "odor eliminator" 914, "drainage pipe" 585, "moisture barrier" 373, "pipe repair clamp" 201, "dricore" 250.
 
+## 2 Jan 2027 update
+
+- Bing data to 31 Dec: 497 impressions / 13 clicks in 18-31 Dec, against 492 / 14 for 4-17 Dec. 30 days: 1,047 / 30 against 1,163 / 17. Flat over two weeks. No page verdict changed.
+- **Winner: `best-basement-wall-sealer`** (102 impressions / 6 clicks, position 4.0; 9 search visitors in 19 Dec-1 Jan against 6 before).
+- `egress-window-requirements` had a Bing click for a Massachusetts query and one search visitor. `efflorescence-on-basement-walls` had one click on "what salts precipitate through wet cinder block basements". Both now answer those queries. Single clicks are not a trend.
+- `GetUrlInfo`: `best-basement-crack-sealer`, `best-window-well-covers` and `best-moisture-absorber` still have no crawl.
+- Three brand pages went up today (OdoBan, Wet & Forget, Great Stuff). With Sikaflex and KILZ that makes five "which one do I need" brand pages: judge them from 15 Jan before adding more (A5). Brand searches are partly people looking for the maker's own site.
+- Great Stuff's household Window & Door can was AVAILABLE_DATE, so that page uses the Pro kit. Scarce stock on Monday's check: Wet & Forget Indoor B00FGIGTQU, Unger B000KKIMAU. Shops elsewhere mark SNOWPEELER 3003 discontinued: recheck B07VZ7654P.
+- Use `search-report.mjs` with its output sent to a file: piping it to `head` stops it before it writes the JSON.
+- Open terms with volume: "odor eliminator" 832 (beside the OdoBan page if it earns impressions), "zinsser primer" 640, "enzyme cleaner" 1,743 (mostly pets and drains), "weep holes" 429, "drainage pipe" 514, "air quality monitor" 391, "radon test kit" 880 (owner's call, like the other radon terms), "carbon monoxide detector" 7,300 and "weather stripping for doors" 1,688 (outside the niche: owner's call).
+
 ## Site positioning vs. what the data shows
 
 `README.md` and `docs/bing-playbook.md` describe this site as a backup power site (owner decision, 19 Nov 2026),
